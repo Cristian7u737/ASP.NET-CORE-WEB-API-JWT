@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\ASP.NET 6 CORE WEB API REST.props" />
+</Project>

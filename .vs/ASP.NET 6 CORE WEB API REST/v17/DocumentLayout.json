@@ -1,0 +1,424 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|d:\\xcf\\documents\\asp.net 6 core web api rest\\properties\\controllers\\autenticacioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|solutionrelative:properties\\controllers\\autenticacioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|d:\\xcf\\documents\\asp.net 6 core web api rest\\models\\resultadoapimodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|solutionrelative:models\\resultadoapimodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|d:\\xcf\\documents\\asp.net 6 core web api rest\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|d:\\xcf\\documents\\asp.net 6 core web api rest\\models\\usuariomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|solutionrelative:models\\usuariomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|d:\\xcf\\documents\\asp.net 6 core web api rest\\properties\\controllers\\productocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|solutionrelative:properties\\controllers\\productocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|d:\\xcf\\documents\\asp.net 6 core web api rest\\models\\resultadocredencialmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|solutionrelative:models\\resultadocredencialmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|d:\\xcf\\documents\\asp.net 6 core web api rest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|d:\\xcf\\documents\\asp.net 6 core web api rest\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|d:\\xcf\\documents\\asp.net 6 core web api rest\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|d:\\xcf\\documents\\asp.net 6 core web api rest\\servicios\\servicio_api.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|solutionrelative:servicios\\servicio_api.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|d:\\xcf\\documents\\asp.net 6 core web api rest\\servicios\\iservicio_api.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|solutionrelative:servicios\\iservicio_api.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|d:\\xcf\\documents\\asp.net 6 core web api rest\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|solutionrelative:views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|d:\\xcf\\documents\\asp.net 6 core web api rest\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|solutionrelative:models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|d:\\xcf\\documents\\asp.net 6 core web api rest\\models\\productomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|solutionrelative:models\\productomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|d:\\xcf\\documents\\asp.net 6 core web api rest\\views\\home\\producto.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|solutionrelative:views\\home\\producto.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|d:\\xcf\\documents\\asp.net 6 core web api rest\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|solutionrelative:views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|d:\\xcf\\documents\\asp.net 6 core web api rest\\sqlconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|solutionrelative:sqlconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|d:\\xcf\\documents\\asp.net 6 core web api rest\\properties\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|solutionrelative:properties\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|d:\\xcf\\documents\\asp.net 6 core web api rest\\asp.net 6 core web api rest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|solutionrelative:asp.net 6 core web api rest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|d:\\xcf\\documents\\asp.net 6 core web api rest\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|solutionrelative:views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|d:\\xcf\\documents\\asp.net 6 core web api rest\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|d:\\xcf\\documents\\asp.net 6 core web api rest\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{13666F0C-E568-4F59-BBCE-CBA583EA25ED}|ASP.NET 6 CORE WEB API REST.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 15,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-01-04T20:51:51.276Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:16:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:15:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:14:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:13:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:254354193:0:{71f361cc-493f-47c0-923f-f2570b6f8618}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1613416671:0:{71f361cc-493f-47c0-923f-f2570b6f8618}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAA4AAABQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-09T21:18:12.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ResultadoAPIModel.cs",
+              "DocumentMoniker": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Models\\ResultadoAPIModel.cs",
+              "RelativeDocumentMoniker": "Models\\ResultadoAPIModel.cs",
+              "ToolTip": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Models\\ResultadoAPIModel.cs",
+              "RelativeToolTip": "Models\\ResultadoAPIModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-09T17:07:26.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AutenticacionController.cs",
+              "DocumentMoniker": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Properties\\Controllers\\AutenticacionController.cs",
+              "RelativeDocumentMoniker": "Properties\\Controllers\\AutenticacionController.cs",
+              "ToolTip": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Properties\\Controllers\\AutenticacionController.cs",
+              "RelativeToolTip": "Properties\\Controllers\\AutenticacionController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAxwBQAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-11T15:21:05.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-01-10T19:39:28.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AQIAADIAAAAAAAAAAAAAAA0AAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-01-10T16:02:37.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductoModel.cs",
+              "DocumentMoniker": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Models\\ProductoModel.cs",
+              "RelativeDocumentMoniker": "Models\\ProductoModel.cs",
+              "ToolTip": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Models\\ProductoModel.cs",
+              "RelativeToolTip": "Models\\ProductoModel.cs",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAowA4AAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-04T15:25:27.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IServicio_API.cs",
+              "DocumentMoniker": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Servicios\\IServicio_API.cs",
+              "RelativeDocumentMoniker": "Servicios\\IServicio_API.cs",
+              "ToolTip": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Servicios\\IServicio_API.cs",
+              "RelativeToolTip": "Servicios\\IServicio_API.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-09T17:31:53.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Servicio_API.cs",
+              "DocumentMoniker": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Servicios\\Servicio_API.cs",
+              "RelativeDocumentMoniker": "Servicios\\Servicio_API.cs",
+              "ToolTip": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Servicios\\Servicio_API.cs",
+              "RelativeToolTip": "Servicios\\Servicio_API.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABcAAABJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-09T17:35:49.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SqlConnectionFactory.cs",
+              "DocumentMoniker": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\SqlConnectionFactory.cs",
+              "RelativeDocumentMoniker": "SqlConnectionFactory.cs",
+              "ToolTip": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\SqlConnectionFactory.cs",
+              "RelativeToolTip": "SqlConnectionFactory.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-08T17:18:35.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductoController.cs",
+              "DocumentMoniker": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Properties\\Controllers\\ProductoController.cs",
+              "RelativeDocumentMoniker": "Properties\\Controllers\\ProductoController.cs",
+              "ToolTip": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Properties\\Controllers\\ProductoController.cs",
+              "RelativeToolTip": "Properties\\Controllers\\ProductoController.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-04T15:39:05.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsuarioModel.cs",
+              "DocumentMoniker": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Models\\UsuarioModel.cs",
+              "RelativeDocumentMoniker": "Models\\UsuarioModel.cs",
+              "ToolTip": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Models\\UsuarioModel.cs",
+              "RelativeToolTip": "Models\\UsuarioModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-09T17:03:14.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Models\\ErrorViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-10T16:51:13.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Properties\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Properties\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Properties\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Properties\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-09T21:22:46.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ASP.NET 6 CORE WEB API REST.csproj",
+              "DocumentMoniker": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\ASP.NET 6 CORE WEB API REST.csproj",
+              "RelativeDocumentMoniker": "ASP.NET 6 CORE WEB API REST.csproj",
+              "ToolTip": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\ASP.NET 6 CORE WEB API REST.csproj",
+              "RelativeToolTip": "ASP.NET 6 CORE WEB API REST.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-01-10T16:49:27.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Privacy.cshtml",
+              "ToolTip": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Views\\Home\\Privacy.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-01-10T16:02:39.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Producto.cshtml",
+              "DocumentMoniker": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Views\\Home\\Producto.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Producto.cshtml",
+              "ToolTip": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Views\\Home\\Producto.cshtml",
+              "RelativeToolTip": "Views\\Home\\Producto.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-01-10T16:02:41.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-01-10T19:39:22.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Error.cshtml",
+              "ToolTip": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Error.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-01-10T16:48:16.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-01-10T16:02:45.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-01-10T16:11:03.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ResultadoCredencialModels.cs",
+              "DocumentMoniker": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Models\\ResultadoCredencialModels.cs",
+              "RelativeDocumentMoniker": "Models\\ResultadoCredencialModels.cs",
+              "ToolTip": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\Models\\ResultadoCredencialModels.cs",
+              "RelativeToolTip": "Models\\ResultadoCredencialModels.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-01-09T17:05:32.486Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

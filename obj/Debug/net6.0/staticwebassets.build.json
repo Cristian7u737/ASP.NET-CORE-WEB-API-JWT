@@ -1,0 +1,50 @@
+{
+  "Version": 1,
+  "Hash": "lSwAkBO44HK37MBWY8zbEnrN56pP2xUP+UKOcp4fPZw=",
+  "Source": "ASP.NET 6 CORE WEB API REST",
+  "BasePath": "_content/ASP.NET 6 CORE WEB API REST",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [
+    {
+      "Identity": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\obj\\Debug\\net6.0\\scopedcss\\bundle\\ASP.NET 6 CORE WEB API REST.styles.css",
+      "SourceId": "ASP.NET 6 CORE WEB API REST",
+      "SourceType": "Computed",
+      "ContentRoot": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\obj\\Debug\\net6.0\\scopedcss\\bundle\\",
+      "BasePath": "_content/ASP.NET 6 CORE WEB API REST",
+      "RelativePath": "ASP.NET 6 CORE WEB API REST.styles.css",
+      "AssetKind": "All",
+      "AssetMode": "CurrentProject",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "ScopedCss",
+      "AssetTraitValue": "ApplicationBundle",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\obj\\Debug\\net6.0\\scopedcss\\bundle\\ASP.NET 6 CORE WEB API REST.styles.css"
+    },
+    {
+      "Identity": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\obj\\Debug\\net6.0\\scopedcss\\projectbundle\\ASP.NET 6 CORE WEB API REST.bundle.scp.css",
+      "SourceId": "ASP.NET 6 CORE WEB API REST",
+      "SourceType": "Computed",
+      "ContentRoot": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\obj\\Debug\\net6.0\\scopedcss\\projectbundle\\",
+      "BasePath": "_content/ASP.NET 6 CORE WEB API REST",
+      "RelativePath": "ASP.NET 6 CORE WEB API REST.bundle.scp.css",
+      "AssetKind": "All",
+      "AssetMode": "Reference",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "ScopedCss",
+      "AssetTraitValue": "ProjectBundle",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\obj\\Debug\\net6.0\\scopedcss\\projectbundle\\ASP.NET 6 CORE WEB API REST.bundle.scp.css"
+    }
+  ]
+}

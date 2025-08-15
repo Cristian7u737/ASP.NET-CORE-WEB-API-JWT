@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "BGomu8865y4=",
+  "success": false,
+  "projectFilePath": "D:\\XCF\\Documents\\ASP.NET 6 CORE WEB API REST\\ASP.NET 6 CORE WEB API REST.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "No se puede cargar el índice de servicio del origen https://api.nuget.org/v3/index.json.\r\n  Error al enviar la solicitud.\r\n  No se puede resolver el nombre remoto: 'api.nuget.org'",
+      "libraryId": "System.Threading.Tasks.Extensions"
+    }
+  ]
+}
